@@ -1,0 +1,33 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "mac": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "custom.clean-2209-ui",
+    "name": "Clean 2.2091 UI",
+    "version": "v1.0.0",
+    "developer": "Custom",
+    "description": "Hides 2.2091 death markers and extra pause/menu UI clutter.",
+    "settings": {
+        "hide-death-markers": {
+            "name": "Hide Death Markers",
+            "description": "Forces death marker spawning and rendering off.",
+            "type": "bool",
+            "default": true
+        },
+        "clean-pause-ui": {
+            "name": "Clean Pause Menu",
+            "description": "Hides extra 2.2091 buttons from PauseLayer.",
+            "type": "bool",
+            "default": true
+        },
+        "clean-main-menu": {
+            "name": "Hide Main Menu News Button",
+            "description": "Hides the News button on the main menu.",
+            "type": "bool",
+            "default": true
+        }
+    }
+}
